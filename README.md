@@ -1,16 +1,17 @@
-## Hi there 👋
+# Howdy, I'm RubyHusky40
 
-<!--
-**RubyHusky40/RubyHusky40** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Freelance developer · Linux and self-hosting
 
-Here are some ideas to get you started:
+> Code and coffee. Python | learning Indonesian 👋 🪐
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Which languages do you speak?**
+Learning Greek.
+
+**What are you working on right now?**
+Learning Rust and TypeScript; Building a parser for an obscure format; Exploring distributed systems.
+
+**What do you work with?**
+`TypeScript` · `Kotlin & Android` · `Go` · `C++` · `TypeScript, React & Node.js` · `Lua` · `Go & Docker`.
+
+**What do you do?**
+I'm a freelance developer. Just building things. Based in Chiang Mai Thailand.
